@@ -2472,6 +2472,7 @@ var rules = [
             "mobatek.net",
             "mobile01.com",
             "mobileways.de",
+            "mobilism.org",
             "moby.to",
             "mod.io",
             "modernchinastudies.org",
